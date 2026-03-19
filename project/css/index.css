@@ -1,0 +1,249 @@
+body { 
+    margin: 0; 
+    padding:0;
+    font-family: sans-serif; 
+    /* background-color: #ddd0c18c; */
+    background-image: "1stbgTDT.jpg";
+  background-repeat: no-repeat;
+  background-size: cover; 
+  background-position: center; 
+}
+
+/* Hamburger Icon Styling */
+.menu-btn {
+    cursor: pointer;
+    padding: 15px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1300;
+}
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+    transition: 0.4s;
+}
+
+/* Sidebar Styling */
+.side-nav {
+    height: 100%;
+    width: 0; /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(108,81,65,0.3);
+    overflow-x: hidden;
+    transition: 0.5s; /* Smooth animation */
+    padding-top: 60px;
+    z-index: 1200;
+}
+.side-nav a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 22px;
+    color: #6c5141;
+    display: block;
+    transition: 0.3s;
+    font-style: bold;
+    font-family:'Times New Roman', Times, serif;
+}
+.side-nav a:hover { 
+    color: #837e7e; 
+}
+
+/* Class to open the menu */
+.side-nav.active {
+    width: 250px; /* Slide in */
+}
+
+/*logo*/
+.logo-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 5px 0;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.61);
+    height: 22%;
+}
+
+.logo-header img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 200px; /* adjust size as you like */
+    margin-top: 0%;
+    background-color: none;
+}
+.navigation {
+    margin-top: 0px; /* adjust to match header height */
+}
+
+/*delicious moment bg*/
+.hero {
+    margin-top: none;              /* adjust so it sits below fixed header/nav */
+    padding: 120px 90px;
+    background-image: "1stbgTDT.jpg";
+    /* background-color: #000;   */
+    background-position: 40% center;   /* 0% = far left, 50% = center; try 30% */
+    text-align:right;
+    color: #fff;
+    padding-left: 25%;  
+    position: relative;
+    min-height: 100vh; 
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);   /* dark transparent overlay */
+    z-index: 0;
+}
+
+.hero-title {
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    margin-bottom: 15px;
+    margin-right: 20%;
+    font-style: italic;
+    max-width: 450px;
+    margin-left: auto;
+    position: relative;
+    z-index: 1;
+    margin-top:30%;
+}
+
+.hero-about {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-right: 20%;
+    font-family: "Times new roman", serif;
+    max-width: 550px;
+    margin-left: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/*productsitem iconss*/
+.products-icons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);      /* eaxct 4 icons/columns in one row*/
+    gap: 20px;
+    padding: 40px 20px;
+    background: rgba(0, 0, 0, 0.4);
+    /* background-color: rgba(199, 191, 168);          background of icons */
+}
+
+@media (max-width: 768px) {
+    .products-icons {
+        grid-template-columns: repeat(2, 1fr); /* 2 per row on small screens */
+    }
+}
+
+.product-icon {
+    text-decoration: none;
+    color: #5f2119;     /*icons text color*/
+    text-align: center;
+    padding: 20px 10px;
+    border-radius: 10px;
+    background: rgba(198, 177, 149, 0.895);     /*icon box bg color*/
+    transition: transform 0.2s, background 0.2s;
+    margin-top: 6%;
+}
+
+.product-icon img {
+    /* width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 8px; */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+
+    background: #ffffff99;          /* circle background color */
+    border-radius: 50%;        /* makes it a circle */
+    padding: 7px;             /* space around icon inside circle */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.product-icon span {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Cookie", cursive;
+}
+
+.product-icon:hover {
+    transform: translateY(-3px);
+    background: rgba(185, 137, 146, 0.827);       /*icon box hover color*/
+}
+
+/*line after icons*/
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px 0;
+    /* color: #7c2220;               texts color after icons */
+    color:#fff;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0%;
+    font-family: "Pacifico", cursive;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.section-divider::before,
+.section-divider::after {
+    content: "";
+    flex: 1;
+    height: 4px;
+    background: rgba(195, 158, 164, 0.753);  /* line color */
+    margin: 0 10px;
+}
+
+.icon-abt {
+    max-width: 600px;
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.5;
+    /* background: rgba(255, 255, 255, 0.567);  */
+    border-radius: 8px;
+}
+
+/*footer contact details*/
+.site-footer {
+    background-color: rgba(95, 33, 25, 0.723);         /*  plain background color */
+    color: #fff;
+    padding: 50px 30px;
+    display: flex;
+    justify-content: space-between;  /* left + right edges */
+    align-items: center;
+    flex-wrap: wrap;                 /* stack on small screens */
+}
+
+.footer-right {
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Cookie";
+}
+
+.footer-left {
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.4;
+    font-family: cursive;
+}
+
+.footer-left p {
+    margin: 2px 0;
+}

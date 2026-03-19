@@ -1,0 +1,237 @@
+
+/* Page background and base font */
+  body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-image: url("../menubg.jpg");
+ background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  /* remove this: background-attachment: fixed; */
+  /* or explicitly set: */
+  background-attachment: scroll;
+}
+
+/* Hamburger Icon Styling */
+.menu-btn {
+    cursor: pointer;
+    padding: 15px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1300;
+}
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+    transition: 0.4s;
+}
+
+/* Sidebar Styling */
+.side-nav {
+    height: 100%;
+    width: 250px; /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: -250px;
+    background-color: #6c51414f;
+    overflow-x: hidden;
+    transition: 0.5s; /* Smooth animation */
+    padding-top: 60px;
+    z-index: 1200;
+}
+
+.side-nav.open {
+  left: 0;
+}
+
+.side-nav a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 22px;
+    color: #6c5141;
+    display: block;
+    transition: 0.3s;
+    font-style: bold;
+    font-family:'Times New Roman', Times, serif;
+}
+.side-nav a:hover { 
+    color: #837e7e; 
+}
+
+/* Class to open the menu */
+.side-nav.active {
+    width: 250px; /* Slide in */
+}
+
+.names {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.names li a {
+  display: block;
+  padding: 12px 20px;
+  color: #76311fdd;
+  text-decoration: none;
+}
+
+/*logo*/
+.logo-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 5px 0;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.61);
+    height: 22%;
+}
+
+.logo-header img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 200px; /* adjust size as you like */
+    margin-top: 0%;
+    background-color: none;
+}
+.navigation {
+    margin-top: 5px; /* adjust to match header height */
+}
+
+
+/* Center the grid of blocks */
+.menu-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-image: "menubg.jpg"; 
+  flex-direction: column;     /* NEW: stack title + grid vertically */
+  align-items: center;
+  padding: 140px 20px 40px;   /* extra top padding to clear fixed logo */
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-grid {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  position: relative;
+  margin-top: 40px;
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 2.4rem;
+  letter-spacing: 0.25em;
+  color: #a0111fe9;
+  margin-bottom: 30px;
+  margin-top:5%;
+  font-family: "Pacifico", cursive;
+}
+
+/* Each block */
+.menu-card {
+  background: #6c514182;
+  color: #c9b38cd4;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+  border: 3px solid #a28c75;
+}
+
+.menu-card h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-family: "Pacifico", cursive;
+}
+
+.menu-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-card li {
+  padding: 4px 0;
+  color: #681a19ea;
+  font-size: large;
+  font-weight: 700;
+}
+
+/* Zoom on hover */
+.menu-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+  z-index: 2;
+  background-color: #e8d3bcd2;    /* lighter card */
+  color: #a42269;               /* darker text for contrast */
+}
+
+/* When hovering any card, blur the others */
+.menu-grid:hover .menu-card {
+  filter: blur(4px);
+  transition: filter 0.3s ease;
+}
+
+.menu-grid:hover .menu-card:hover {
+  filter: none;
+}
+
+.menu-page {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.menu-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: rgba(13, 31, 35, 0.7); */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+/* Show overlay when grid is hovered */
+.menu-grid:hover ~ .overlay,
+.menu-page:hover::before {
+  opacity: 1;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;  /* name left, price right */
+  align-items: center;
+  padding: 4px 0;
+  color: #681a19ea;
+}
+
+.item-name {
+  flex: 1;
+}
+
+.item-price {
+  margin-left: 12px;
+  color: #681a19ea;
+  font-weight: 700;
+}

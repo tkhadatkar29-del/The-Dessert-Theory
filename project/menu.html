@@ -1,0 +1,267 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu</title>
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+     <!--logo header-->
+    <header class ="logo-header">
+        <img src="thedesserttheorylogo.png" alt="Logo"></img>
+    </header>
+
+    <!--side hamburger menu-->
+   <nav class="navigation">
+    <div class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+
+    <div id="side-menu" class="side-nav">
+        <ul class="names" type="none">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+   </nav>
+
+   <!--blocks of mneu-->
+   <main class="menu-page">
+    <h1 class="menu-title">Menu</h1>
+    <div class="menu-grid">
+      <!-- 8 blocks -->
+       <section class="menu-card">
+    <h2>Cakes</h2>
+    <ul class="menu-list">
+      <li class="menu-item">
+        <span class="item-name">Fruit Cake</span>
+        <span class="item-price">400/-</span>
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Cheesecake</span>
+        <span class="item-price">500/-</span>
+      </li>
+      <li class="menu-item">
+        <span class="item-name">BlackForest</span>
+        <span class="item-price">350/-</span>
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Red Velvet</span>
+        <span class="item-price">400/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Chocolate Cake</span>
+        <span class="item-price">350/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Marble Cake</span>
+        <span class="item-price">300/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Chiffon Cake</span>
+        <span class="item-price">350/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Pastries</h2>
+    <ul class="menu-list">
+      <li class="menu-item">
+        <span class="item-name">Opera</span>
+        <span class="item-price">120/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Hazelnut</span>
+        <span class="item-price">150/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Rocky Road</span>
+        <span class="item-price">150/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Lemon</span>
+        <span class="item-price">120/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Swiss Roll</span>
+        <span class="item-price">130/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Brews</h2>
+    <ul class="menu-list">
+      <li class="menu-item">
+        <span class="item-name">Cappucino</span>
+        <span class="item-price">220/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Mocha</span>
+        <span class="item-price">200/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Iced latte</span>
+        <span class="item-price">180/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Chocolate Shake</span>
+        <span class="item-price">140/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Blueberry Shake</span>
+        <span class="item-price">160/-</span>    
+      </li>
+      <li class="menu-item">
+        <span class="item-name">Matcha</span>
+        <span class="item-price">180/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Pie</h2>
+    <ul class="menu-list">
+         <li class="menu-item">
+        <span class="item-name">Tart</span>
+        <span class="item-price">120/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Galette</span>
+        <span class="item-price">150/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Chiffon</span>
+        <span class="item-price">120/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Apple Crust</span>
+        <span class="item-price">160/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Custard Pie</span>
+        <span class="item-price">120/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Cream Pie</span>
+        <span class="item-price">100/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Cupcakes</h2>
+    <ul class="menu-list">
+         <li class="menu-item">
+        <span class="item-name">Muffins</span>
+        <span class="item-price">100/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Lemon Poppy Seed</span>
+        <span class="item-price">130/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Raspberry Frappe</span>
+        <span class="item-price">160/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Pistachio</span>
+        <span class="item-price">160/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Chocolate Chip</span>
+        <span class="item-price">120/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Chocolates</h2>
+    <ul class="menu-list">
+         <li class="menu-item">
+        <span class="item-name">Truffles</span>
+        <span class="item-price">150/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Brownies</span>
+        <span class="item-price">120/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Fudge Finger</span>
+        <span class="item-price">120/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">White Chocolate</span>
+        <span class="item-price">100/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Caramel</span>
+        <span class="item-price">100/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Cookies</h2>
+    <ul class="menu-list">
+         <li class="menu-item">
+        <span class="item-name">Macrons</span>
+        <span class="item-price">150/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Chocochip Cookie</span>
+        <span class="item-price">100/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Almond Cookie</span>
+        <span class="item-price">200/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Biscoff Cookie</span>
+        <span class="item-price">120/-</span>    
+      </li>
+    </ul>
+  </section>
+
+  <section class="menu-card">
+    <h2>Breads</h2>
+    <ul class="menu-list">
+         <li class="menu-item">
+        <span class="item-name">Beagel</span>
+        <span class="item-price">140/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Doghnut</span>
+        <span class="item-price">100/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Cinnamon Roll</span>
+        <span class="item-price">140/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Croissant</span>
+        <span class="item-price">160/-</span>    
+      </li>
+       <li class="menu-item">
+        <span class="item-name">Cream Puff</span>
+        <span class="item-price">120/-</span>    
+      </li>
+    </ul>
+  </section>
+
+    </div>
+  </main>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
